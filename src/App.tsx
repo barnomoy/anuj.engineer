@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 // import type { FormEvent } from 'react'
 import { motion } from 'framer-motion'
+import photo from "./assets/Photo_Engr_Anuj.jpg";
 import {
   ArrowDown,
   ArrowUp,
@@ -120,7 +121,16 @@ function App() {
           </motion.div>
           <motion.div className="hero-profile" initial={{ opacity: 0, scale: 0.96 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.8, delay: 0.15 }}>
             <div className="profile-frame">
-              <div className="profile-placeholder"><span>AK</span><small>Professional Profile Photograph</small></div>
+              <div className="profile-placeholder">
+                {/* <span>AK</span>
+                <small>Professional Profile Photograph</small> */}
+                <img
+                  src={photo}
+                  alt="Anuj Kumar Dey"
+                  className="profile-image"
+                />
+              </div>
+
             </div>
             <div className="experience-badge"><strong>7+</strong><span>Years in<br />Engineering</span></div>
           </motion.div>
@@ -345,7 +355,7 @@ function App() {
               </div>
             </div>
             <div className="contact-grid">
-              
+
 
               <div className="language-card">
                 <Languages size={28} />
