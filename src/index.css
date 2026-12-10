@@ -70,7 +70,8 @@ img { max-width: 100%; display: block; }
 .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
 .hero-profile { position: absolute; z-index: 3; right: max(44px, calc((100% - 1180px) / 2)); bottom: 70px; width: 250px; height: 310px; }
 .profile-frame { height: 100%; border: 1px solid rgba(214,168,79,.65); border-bottom: 0; padding: 9px 9px 0; }
-.profile-placeholder { height: 100%; display: grid; place-content: center; text-align: center; background: linear-gradient(145deg, rgba(51,78,104,.96), rgba(16,42,67,.98)); color: white; }
+ /* rgba(16,42,67,.98) */
+.profile-placeholder { height: 100%; display: grid; place-content: center; text-align: center; background: linear-gradient(145deg, rgba(214,168,79,.7), rgba(214,168,79,.7)); color: white; }
 .profile-placeholder span { display: grid; place-items: center; width: 104px; height: 104px; margin-inline: auto; border: 1px solid rgba(214,168,79,.7); border-radius: 50%; color: var(--gold); font-family: Georgia, serif; font-size: 38px; }
 .profile-placeholder small { max-width: 150px; margin-top: 18px; color: #bcccdc; font-size: 9px; letter-spacing: .12em; text-transform: uppercase; }
 .experience-badge { position: absolute; left: -58px; bottom: 28px; width: 112px; height: 112px; display: flex; align-items: center; justify-content: center; gap: 7px; background: var(--gold); color: var(--navy); box-shadow: 0 12px 30px rgba(0,0,0,.18); }
