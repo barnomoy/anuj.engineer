@@ -1824,17 +1824,19 @@ img {
 
   .experience-badge {
     /* width: 125px; */
-     width: 100px;
+    width: 100px;
     /* height: 85px; */
     height: 70px;
     left: -50px;
-    bottom: 12px;
-    gap: 6px;
+    /* bottom: 12px; */
+    bottom: 10px;
+    /* gap: 6px; */
+    gap: 5px;
   }
 
   .experience-badge strong {
     /* font-size: 28px; */
-     font-size: 18px;
+    font-size: 18px;
     flex-shrink: 0;
   }
 
@@ -1847,7 +1849,8 @@ img {
   }
 
   .expertise-card {
-    min-height: 170px;
+    /* min-height: 170px; */
+    min-height: 1200px;
   }
 
   .research-grid {
@@ -1878,29 +1881,29 @@ img {
 
   /* more update */
 
- 
-.hero-profile {
-  width: 160px;
-  height: 210px;
-  margin: 20px auto 30px;
-}
 
-.experience-badge {
-  width: 125px;
-  height: 85px;
-  left: -35px;
-  bottom: 12px;
-  gap: 6px;
-}
+  .hero-profile {
+    width: 160px;
+    height: 210px;
+    margin: 20px auto 30px;
+  }
 
-.experience-badge strong {
-  font-size: 28px;
-  flex-shrink: 0;
-}
+  .experience-badge {
+    width: 125px;
+    height: 85px;
+    left: -35px;
+    bottom: 12px;
+    gap: 6px;
+  }
 
-.experience-badge span {
-  font-size: 8px;
-}
+  .experience-badge strong {
+    font-size: 28px;
+    flex-shrink: 0;
+  }
+
+  .experience-badge span {
+    font-size: 8px;
+  }
 
 
   /* more update */
