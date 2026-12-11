@@ -1671,7 +1671,7 @@ img {
   }
 
   /* ading */
-  @media (max-width: 440px) {
+  /* @media (max-width: 440px) { */
     .hero-content h1 {
       font-size: 40px;
     }
@@ -1724,7 +1724,7 @@ img {
     .affiliation-row strong {
       font-size: 10px;
     }
-  }
+  /* } */
 
   /* ading */
 }
