@@ -1823,15 +1823,12 @@ img {
   }
 
   .experience-badge {
-    /* width: 125px; */
-    width: 100px;
-    /* height: 85px; */
-    height: 70px;
-    left: -50px;
-    /* bottom: 12px; */
-    bottom: 10px;
-    /* gap: 6px; */
-    gap: 5px;
+    position: absolute;
+    width: 125px;
+    height: 75px;
+    left: -55px;
+    bottom: -20px;
+    z-index: 2;
   }
 
   .experience-badge strong {
