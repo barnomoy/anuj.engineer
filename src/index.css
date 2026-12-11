@@ -1878,20 +1878,21 @@ img {
   .hero-profile {
     width: 160px;
     height: 210px;
-    margin: 20px auto 30px;
+    margin: 20px auto 45px;
+    position: relative;
   }
 
   .experience-badge {
+    position: absolute;
     width: 125px;
-    height: 85px;
-    left: -35px;
-    bottom: 12px;
-    gap: 6px;
+    height: 75px;
+    left: -15px;
+    bottom: -20px;
+    z-index: 2;
   }
 
   .experience-badge strong {
-    font-size: 28px;
-    flex-shrink: 0;
+    font-size: 26px;
   }
 
   .experience-badge span {
