@@ -1875,29 +1875,30 @@ img {
 
   /* more update */
 
-  .hero-profile {
-    width: 160px;
-    height: 210px;
-    margin: 20px auto 45px;
-    position: relative;
-  }
+ 
+.hero-profile {
+  width: 160px;
+  height: 210px;
+  margin: 20px auto 30px;
+}
 
-  .experience-badge {
-    position: absolute;
-    width: 125px;
-    height: 75px;
-    left: -15px;
-    bottom: -20px;
-    z-index: 2;
-  }
+.experience-badge {
+  width: 125px;
+  height: 85px;
+  left: -35px;
+  bottom: 12px;
+  gap: 6px;
+}
 
-  .experience-badge strong {
-    font-size: 26px;
-  }
+.experience-badge strong {
+  font-size: 28px;
+  flex-shrink: 0;
+}
 
-  .experience-badge span {
-    font-size: 8px;
-  }
+.experience-badge span {
+  font-size: 8px;
+}
+
 
   /* more update */
 }
