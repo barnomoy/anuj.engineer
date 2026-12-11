@@ -1823,10 +1823,10 @@ img {
   }
 
   .experience-badge {
-    position: absolute;
+    /* position: absolute; */
     width: 125px;
     height: 75px;
-    left: -55px;
+    left: -70px;
     bottom: -20px;
     z-index: 2;
   }
