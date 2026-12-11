@@ -1665,6 +1665,60 @@ img {
   }
 
   /* ading */
+
+
+  /* more update */
+  .hero-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    padding: 90px 16px 50px;
+  }
+
+  .hero-profile {
+    display: block;
+    position: relative;
+    order: 1;
+    right: auto;
+    bottom: auto;
+    align-self: center;
+    width: 180px;
+    height: 230px;
+    margin: 25px auto 35px;
+    flex-shrink: 0;
+  }
+
+  .hero-content {
+    order: 2;
+    width: 100%;
+    margin: 0;
+    position: relative;
+    z-index: 2;
+  }
+
+  .profile-placeholder {
+    height: 100%;
+    overflow: hidden;
+  }
+
+  .profile-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+  }
+
+  .experience-badge {
+    left: -25px;
+    bottom: 15px;
+    width: 110px;
+    height: 100px;
+  }
+
+  /* more update */
 }
 
 @media (max-width: 440px) {
@@ -1817,6 +1871,34 @@ img {
 
 
   /* ading */
+
+
+  /* more update */
+
+  .hero-profile {
+    width: 160px;
+    height: 210px;
+    margin: 20px auto 30px;
+  }
+
+  .experience-badge {
+    width: 125px;
+    height: 85px;
+    left: -35px;
+    bottom: 12px;
+    gap: 6px;
+  }
+
+  .experience-badge strong {
+    font-size: 28px;
+    flex-shrink: 0;
+  }
+
+  .experience-badge span {
+    font-size: 8px;
+  }
+
+  /* more update */
 }
 
 @media (prefers-reduced-motion: reduce) {
